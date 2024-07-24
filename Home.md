@@ -3,4 +3,4 @@ This wiki is coded with [MarkDown](https://github.com/adam-p/markdown-here/wiki/
 
 Like HTML (HyperText Markup Language), MarkDown is not "programming" but it is "coding". The ability to follow syntax (rules for how to make things look the way you want) transfers to programming, which is harder.  So taking class notes in MarkDown is good practice.  Also, many applications (like Github and Replit) rely on MarkDown for documentation. 
 
-Here is a JavaScript Textbook written in MarkDown: [Stydy Material] (https://github.com/Raghav-0311/Stydy-Material/tree/main/JavaScript). _Bookmark it!_
+Here is a JavaScript Textbook written in MarkDown: [Stydy Material](https://github.com/Raghav-0311/Stydy-Material/tree/main/JavaScript). _Bookmark it!_
